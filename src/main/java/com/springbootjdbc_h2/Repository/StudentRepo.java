@@ -44,6 +44,6 @@ public class StudentRepo {
                 return student;
             }
         };
-        return null;
+        return jdbcTemplate.query(sql, rowMapper);
     }
 }
